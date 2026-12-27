@@ -1,0 +1,3 @@
+#+hugo_base_dir: /home/yago/dev/msft/emacs
+
+# Emacs uz

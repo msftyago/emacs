@@ -1,0 +1,7 @@
+baseURL = 'https://emacs.uz/'
+locale = 'en-us'
+title = 'emacs.uz'
+theme = "hugo-theme-relearn"
+
+[markup.goldmark.renderer]
+  unsafe = true
