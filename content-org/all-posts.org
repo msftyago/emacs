@@ -1,7 +1,9 @@
 #+hugo_base_dir: ../
 
-* DONE My first post                                      :tag1:@category1:
+* DONE Friendship with Zola ended, now ox-hugo is my best friend :web:general:
 :PROPERTIES:
-:EXPORT_FILE_NAME: my-first-post
+:EXPORT_FILE_NAME: ox-hugo
 :END:
-This is my post body
+
+** Preface
+I have been using [[https://www.getzola.org/][Zola]] for a while now, and

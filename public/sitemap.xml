@@ -7,6 +7,9 @@
     <loc>http://localhost:1313/categories/category1/index.html</loc>
   </url>
   <url>
+    <loc>http://localhost:1313/index.html</loc>
+  </url>
+  <url>
     <loc>http://localhost:1313/posts/my-first-post/index.html</loc>
   </url>
   <url>

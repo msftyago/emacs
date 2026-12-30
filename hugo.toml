@@ -5,3 +5,16 @@ theme = "hugo-theme-relearn"
 
 [markup.goldmark.renderer]
   unsafe = true
+
+[build]
+  noJSConfigInAssets = true
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.parser]
+      [markup.goldmark.parser.attribute]
+        block = true
+
+  [markup.highlight]
+    lineNumbersInTable = false
+    noClasses = false
